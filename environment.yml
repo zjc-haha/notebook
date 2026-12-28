@@ -1,0 +1,14 @@
+name: py-learn
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - jupyterlab
+  - jupyterlab-git
+  - notebook
+  - ipykernel
+  - ipywidgets
+  - numpy
+  - pandas
+  - matplotlib
+  - requests
