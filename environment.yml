@@ -5,6 +5,7 @@ dependencies:
   - python=3.12
   - jupyterlab
   - jupyterlab-git
+  - jupyterlab_vim
   - notebook
   - ipykernel
   - ipywidgets
