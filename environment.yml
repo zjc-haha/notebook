@@ -13,3 +13,6 @@ dependencies:
   - pandas
   - matplotlib
   - requests
+  - pip
+  - pip:
+      - jupyter-c-kernel
