@@ -16,3 +16,4 @@ dependencies:
   - pip
   - pip:
       - jupyter-c-kernel
+      - bash_kernel
